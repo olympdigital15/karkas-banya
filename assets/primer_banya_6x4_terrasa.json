@@ -1,0 +1,36 @@
+{
+  "name": "Баня 6×4 с террасой 2 м (двускатная, каркас 50×150 с ОСП)",
+  "dims": {"length": 6000, "width": 4000, "wall_height": 2500},
+  "terrace": {"depth": 2000, "post": "150x150", "beam": "2x50x200"},
+  "foundation": {"pile_d": 108, "pile_step_max": 2000, "grillage": "150x150"},
+  "floor": {"joist": "50x200", "step": 600, "insulation": 200, "subfloor_osb": 0, "rodent_mesh": false, "drain": false, "blocking_clear": 0, "flush": false, "subfloor_under": true},
+  "walls": {
+    "stud": "50x150", "step": 600, "partition_stud": "50x100", "header": "2x50x200",
+    "osb": true, "braces": false, "insulation": 150
+  },
+  "ceiling": {"joist": "50x150", "step": 600, "insulation": 200},
+  "roof": {
+    "type": "gable", "pitch": 25, "eave_overhang": 500, "gable_overhang": 400,
+    "rafter": "50x150", "step": 600, "covering": "metal_tile", "gutters": true
+  },
+  "norms": {"insulation_pack_m3": 0.288, "metal_sheet_useful_mm": 1100},
+  "partitions": [
+    {"id": "П1", "from": [2400, 0], "to": [2400, 4000]},
+    {"id": "П2", "from": [0, 1800], "to": [2400, 1800]}
+  ],
+  "rooms": [
+    {"name": "Парная", "type": "steam", "x0": 150, "y0": 1850, "x1": 2350, "y1": 3850},
+    {"name": "Мойка", "type": "wash", "x0": 150, "y0": 150, "x1": 2350, "y1": 1750},
+    {"name": "Комната отдыха", "type": "rest", "x0": 2450, "y0": 150, "x1": 5850, "y1": 3850}
+  ],
+  "openings": [
+    {"wall": "E", "type": "door", "pos": 1500, "width": 900, "height": 2050, "name": "Д1"},
+    {"wall": "П1", "type": "door", "pos": 600, "width": 800, "height": 2000, "name": "Д2"},
+    {"wall": "П2", "type": "door", "pos": 1300, "width": 750, "height": 1900, "name": "Д3"},
+    {"wall": "S", "type": "window", "pos": 3600, "width": 1200, "height": 1200, "sill": 900, "name": "О1"},
+    {"wall": "N", "type": "window", "pos": 3600, "width": 1200, "height": 1200, "sill": 900, "name": "О2"},
+    {"wall": "S", "type": "window", "pos": 900, "width": 600, "height": 600, "sill": 1500, "name": "О3"},
+    {"wall": "W", "type": "window", "pos": 2600, "width": 600, "height": 400, "sill": 1300, "name": "О4"}
+  ],
+  "stove": {"x": 1500, "y": 3300, "chimney_above_roof": null, "pile": true}
+}

@@ -1,0 +1,153 @@
+{
+  "name": "Баня 4,5×6 с террасой — односкатная, каркас 40×100",
+  "dims": {
+    "length": 4500,
+    "width": 4500,
+    "clear_height": 2000
+  },
+  "terrace": {
+    "depth": 1500
+  },
+  "roof": {
+    "type": "shed",
+    "high_side": "E",
+    "slope_mm_per_m": 133,
+    "gable_overhang": 0
+  },
+  "foundation": {
+    "terrace_wall_boards": 4,
+    "bearing_boards": 4,
+    "bearing_mid_piles": false,
+    "wall_w_inset": 20
+  },
+  "floor": {
+    "joist": "40x150",
+    "dry_floor": "tongue",
+    "tongue_t": 36,
+    "tongue_cover": 102,
+    "tongue_len": 6000,
+    "tongue_end_joint": true,
+    "ledger": "50x50",
+    "subfloor_under": true,
+    "drain_mode": "gutter",
+    "drain_min_buildup": 74
+  },
+  "finish": {
+    "floor_tongue": "Доска пола шпунтованная 36×110×6000, сосна, сорт АВ",
+    "decking": "Доска пола строганая 36×140, сухая, не шпунтованная"
+  },
+  "partitions": [
+    {
+      "id": "П1",
+      "from": [
+        2000,
+        0
+      ],
+      "to": [
+        2000,
+        4500
+      ]
+    },
+    {
+      "id": "П2",
+      "from": [
+        0,
+        2000
+      ],
+      "to": [
+        2000,
+        2000
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Душевая",
+      "type": "wash",
+      "x0": 100,
+      "y0": 100,
+      "x1": 1950,
+      "y1": 1950
+    },
+    {
+      "name": "Парная",
+      "type": "steam",
+      "x0": 100,
+      "y0": 2050,
+      "x1": 1950,
+      "y1": 4400
+    },
+    {
+      "name": "Комната отдыха",
+      "type": "rest",
+      "x0": 2050,
+      "y0": 100,
+      "x1": 4400,
+      "y1": 4400
+    }
+  ],
+  "openings": [
+    {
+      "wall": "E",
+      "type": "door",
+      "pos": 950,
+      "width": 920,
+      "height": 2082,
+      "name": "Д1",
+      "kind": "Дверь входная ПВХ 900×2000"
+    },
+    {
+      "wall": "П1",
+      "type": "door",
+      "pos": 950,
+      "width": 720,
+      "height": 1982,
+      "name": "Д2",
+      "kind": "Дверь 700×1900, хвоя"
+    },
+    {
+      "wall": "П2",
+      "type": "door",
+      "pos": 1110,
+      "width": 720,
+      "height": 1970,
+      "name": "Д3",
+      "kind": "Дверь в парную 700×1900"
+    },
+    {
+      "wall": "E",
+      "type": "window",
+      "pos": 2450,
+      "width": 1230,
+      "height": 1240,
+      "sill": 830,
+      "name": "О1",
+      "kind": "Окно ПВХ 1200×1200, двустворчатое"
+    },
+    {
+      "wall": "N",
+      "type": "window",
+      "pos": 950,
+      "width": 530,
+      "height": 540,
+      "sill": 1430,
+      "name": "О2",
+      "kind": "Окно деревянное 500×500 (парная)"
+    },
+    {
+      "wall": "S",
+      "type": "window",
+      "pos": 950,
+      "width": 530,
+      "height": 540,
+      "sill": 1430,
+      "name": "О3",
+      "kind": "Окно деревянное 500×500 (душевая)"
+    }
+  ],
+  "stove": {
+    "x": 1500,
+    "y": 3465,
+    "base": "sheet"
+  }
+}
